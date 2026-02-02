@@ -1,0 +1,14 @@
+div {
+    height: 100px;
+    width: 100px;
+    background-color: #1515c1;
+    transition-duration: 1s;
+    margin-top: 10px;
+    transition: margin-top 2s;
+    transform: rotate(45deg);
+}
+
+div:hover {
+    background-color: yellow;
+    border-radius: 400px;
+}
